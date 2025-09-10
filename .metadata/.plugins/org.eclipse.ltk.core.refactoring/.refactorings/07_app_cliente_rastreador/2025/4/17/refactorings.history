@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;07_app_cliente_rastreador/src/main/resources/templates/listado.html&apos; to &apos;list.html&apos;" description="Rename resource &apos;listado.html&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/main/resources/templates/listado.html" name="list.html" stamp="1745468457001" updateReferences="true"/>
+</session>

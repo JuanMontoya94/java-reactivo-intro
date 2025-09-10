@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;07_app_cliente_rasttreador&apos; to &apos;07_app_cliente_rastreador&apos;" description="Rename resource &apos;07_app_cliente_rasttreador&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/07_app_cliente_rasttreador" name="07_app_cliente_rastreador" stamp="1745382154813" updateReferences="true"/>
+</session>

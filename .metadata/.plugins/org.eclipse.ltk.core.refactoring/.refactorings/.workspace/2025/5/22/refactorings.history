@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;10_microservicio_crud_productos_react_bd/src/test&apos;" deleteContents="false" description="Delete resource &apos;10_microservicio_crud_productos_react_bd/src/test&apos;" element1="/10_microservicio_crud_productos_react_bd/src/test" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1748489358767"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy package &apos;model&apos; to &apos;07_app_cliente_rastreador/src/main/java&apos;&#x0D;&#x0A;- Original project: &apos;06_microservicios_tracker&apos;&#x0D;&#x0A;- Destination element: &apos;07_app_cliente_rastreador/src/main/java&apos;&#x0D;&#x0A;- Original element: &apos;06_microservicios_tracker/src/main/java/model&apos;" description="Copy package" destination="=07_app_cliente_rastreador/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;model" flags="589830" fragments="1" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyPackages" stamp="1745382195373" version="1.0"/>
+</session>

@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\Users\juadamon\Documents\cursos udemy\java reactivo\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2184639061.index
+61230230.index
+3932836924.index
+2890456955.index
+2666467469.index
+3168355661.index
